@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venkatesh P | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+  scroll-behavior:smooth;
+}
+
+header{
+  position:fixed;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  backdrop-filter:blur(10px);
+  background:rgba(0,0,0,0.4);
+  z-index:1000;
+}
+
+header h2{
+  color:#38bdf8;
+}
+
+nav a{
+  margin-left:25px;
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+section{
+  padding:120px 8%;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  min-height:100vh;
+}
+
+.hero-text h1{
+  font-size:50px;
+}
+
+.hero-text span{
+  color:#38bdf8;
+}
+
+.hero-text p{
+  margin:20px 0;
+  max-width:500px;
+  line-height:1.6;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 25px;
+  background:#38bdf8;
+  color:black;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#0ea5e9;
+}
+
+.hero img{
+  width:350px;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.about{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:40px;
+}
+
+.about img{
+  width:300px;
+  border-radius:20px;
+}
+
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card-content h3{
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+.contact{
+  text-align:center;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+
+@media(max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Venkatesh</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Venkatesh P</span></h1>
+    <p>Full Stack Developer specializing in Angular, Node.js, MongoDB, and FastAPI. I build scalable and modern web applications.</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+
+  <img src="images/P venkatesh.jpg" alt="Profile Image">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about">
+    <div>
+      <h2>About Me</h2>
+      <p style="margin-top:20px; max-width:600px; line-height:1.7;">
+        I'm a passionate developer focused on building exam management systems,
+        OMR scanners, and modern web applications. I enjoy solving real-world
+        problems with clean and scalable architecture.
+      </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1581090700227-4c4f50c5d1f3" alt="Working Image">
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="">
+      <div class="card-content">
+        <h3>Exam Management System</h3>
+        <p>Angular & MongoDB based exam system with dashboard and analytics.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581091870627-3b5debcf2b69" alt="">
+      <div class="card-content">
+        <h3>OMR Scanner System</h3>
+        <p>Camera-based OMR sheet scanner for automated grading.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="">
+      <div class="card-content">
+        <h3>FastAPI Student API</h3>
+        <p>High-performance REST API using FastAPI & MongoDB.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p style="margin-top:20px;">
+    📧 venkatesh@example.com <br><br>
+    🌐 github.com/yourusername <br><br>
+    💼 linkedin.com/in/yourprofile
+  </p>
+</section>
+
+<footer>
+  © 2026 Venkatesh P | All Rights Reserved
+</footer>
+
+</body>
+</html>
